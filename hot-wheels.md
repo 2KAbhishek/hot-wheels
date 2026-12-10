@@ -1,12 +1,14 @@
 # Hot Wheels
 
 - 15 Cadillac ATS-V R
+- 15 Dodge Challenger SRT
 - 15 Land Rover Defender
 - 15 Mazda MX-5 Miata
 - 16 Lamborghini Centenario Roadster
 - 18 Camaro SS
 - 19 Corvette ZR1 Convertible
 - 19 Mercedes-Benz A-Class
+- 1965 Honda RA272
 - 1966 Bat Boat
 - 1966 Bat Boat
 - 1967 Jeepster Commando
@@ -26,13 +28,17 @@
 - 2023 Nissan Z
 - 2024 Aston Martin Vantage GT3
 - 21 Ford Bronco
+- 22 Ford Maverick Custom
 - 25/Seven
 - 33 Ford Lo Boy
 - 41 Willys
+- 47 Chevy Fleetline
 - 56 Chevy
 - 59 Chevy Impala
 - 6 Alarm
+- 61 Impala
 - 62 Corvette Gasser
+- 64 Dodge 330
 - 65 Lincoln Continental
 - 65 Mustang 2+2 Fastback
 - 66 Buick Riviera
@@ -44,6 +50,7 @@
 - 68 Lotus Type 49
 - 69 Chevelle
 - 69 Dodge Charger Daytona
+- 69 Ford Mustang Boss 302
 - 70 Buick GSX
 - 70 Chevelle SS Wagon
 - 70 Plymouth Superbird
@@ -51,8 +58,11 @@
 - 71 Dodge Hemi Challenger
 - 71 Ford Escort RS1600
 - 73 Jeep J10
+- 76 Chevy Chevette
 - 8 Crate
+- 84 Audi Sport Quattro
 - 85 Honda City Turbo II
+- 87 Buick Regal GNX
 - 87 Dodge D100
 - 88 Mitsubishi Starion
 - 90 Acura NSX
@@ -78,39 +88,48 @@
 - Batman Arkham Knight Batmobile
 - Batman Forever Batmobile
 - Batmobile (Brave and the Bold)
+- Batmobile (Purple)
 - Big-Air Bel-Air
 - Birthday Burner
 - Blitzspeeder
 - Bogzilla
 - Bone Shaker
 - Bone Shaker (Chrome and Pearl)
+- Bone Shaker (Gold)
 - Boom Car
 - Bounce'N Bass
+- Braille Racer
 - Brick and Motor
 - Bugatti Bolide
 - Bullet Proof
 - Bully Goat
+- Cadillac CTS-V
 - Cadillac Celestiq
 - Cadillac Project GTP Hypercar
+- Carbonator
 - Celero GT
 - Chevroletor (Treasure Hunt)
 - Chevy Blazer 4X4
 - Chevy Super Volt
 - Chop N Bloc
 - Chrysler Pacifica
+- Chrysler Pacifica (White)
 - Classic 55 Nomad
 - Classic TV Series Batmobile
 - Click Shift
 - Cone Shaker (Treasure Hunt)
 - Corvette Grand Sport
+- Corvette Grand Sport Roadster
 - Coupe Clip
 - Crate Racer
 - Crate Racer (Red)
 - Croc Rod
 - Cruise Bruiser
 - Cruise Bruiser
+- Cupra e-Racer
 - Custom 2020 Honda E
 - Custom 2020 Honda E
+- Custom 53 Cadillac
 - Custom 66 Toronado
 - Custom 73 Chevy LUV
 - Custom Cadillac Fleetwood
@@ -127,6 +146,8 @@
 - Disney Steamboat
 - Donut Drifter
 - Draggin' Wagon
+- Dragtor
+- Drift Box
 - Drift'N Break
 - Drift-Ender
 - Dune Daddy
@@ -150,6 +171,7 @@
 - Ford Mustang Mach-E 1400
 - Ford Performance Supervan 4
 - Formula E Gen 3
+- Forward Force
 - Futurismo
 - GMC Hummer EV
 - Glory Chaser
@@ -169,6 +191,7 @@
 - Hako Type D
 - Haulerback
 - Head Gasket
+- Hi-Roller
 - High-Tail Chaser
 - Honda CB750 Cafe
 - Honda Odyssey
@@ -203,6 +226,7 @@
 - Land Rover Series II
 - Later Crater
 - Layin Lowrider
+- Layin Lowrider (Purple)
 - Lil Mad
 - Lil Roar
 - Limited Grip
@@ -248,10 +272,12 @@
 - Monster High Ghoul Mobile
 - Monteracer
 - Morgan Super 3
+- Moto Wing
 - Mountain Mauler
 - Mustang NHRA Funny Car
 - Nailed It
 - Nerve Hammer
+- Night Shifter
 - Nissan Maxima Drift Car
 - Nissan Skyline GT-R
 - PT Fast
@@ -265,6 +291,7 @@
 - Pixel Shaker
 - Polestar TRX (Grey)
 - Polestar TRX (Yellow)
+- Polski Fiat 126p
 - Pontiac Aztek Custom
 - Porsche 911 Carrera Clip
 - Porsche 911 Carrera T
@@ -278,23 +305,27 @@
 - RD-06 (Black)
 - RD-06 (Green)
 - RRRoadster
-- Raijin Express
+- Raijin Express (Black)
+- Raijin Express (White)
 - Rally Speciale
 - Rapid Pulse (Black)
 - Rapid Pulse (Blue)
 - Ravenger S/T
 - Renault Espace F1
+- Ridge Crest GT
 - Rig Heat
 - Rink Racer
 - Rink Racer (Green)
 - Road Bandit
 - Rockin Railer
 - Rockster (Treasure Hunt)
+- Rodger Dodger
 - Rodger Dodger 2.0
 - Roller Toaster
 - Rollin Solo
 - Runway Res-Q
 - Salt Shaker
+- Sandivore
 - Screamliner
 - Silverado
 - Skull Shaker
@@ -318,15 +349,19 @@
 - Terra-Tracktyl
 - Tesla Cyberquad
 - The Dark Knight Batmobile
+- The Vanster
 - Time Shifter
+- Tooned Bone Shaker
 - Total Disposal (Treasure Hunt)
 - Toyota AE86 Sprinter Trueno
 - Track Ripper
 - Turbine Sublime
 - Twin Dorado
 - Twin Tags
+- Ultra Turbofire
 - Uncertain-T
 - Uncertain-T
+- VW Golf MK1 GTI
 - VW ID Buzz Bomb
 - Vairstrike
 - Vespa 90 SS Super Sprint
@@ -430,10 +465,13 @@
 
 - Air Blade
 - Air Blade
+- Airbus Helicopters H130
 - Backdraft
 - Boeing 747-400
 - Boeing F/A-18 Super Hornet
 - Boeing F/A-18 Super Hornet
+- C-130J Super Hercules
+- CH-47 Chinook
 - Cessna 172 Skyhawk
 - Cirrus SF50 Vision Jet
 - Cirrus SF50 Vision Jet
