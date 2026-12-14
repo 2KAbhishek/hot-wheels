@@ -8,6 +8,7 @@
 - 18 Camaro SS
 - 19 Corvette ZR1 Convertible
 - 19 Mercedes-Benz A-Class
+- 1963 Ford Galaxie
 - 1965 Honda RA272
 - 1966 Bat Boat
 - 1966 Bat Boat
@@ -33,6 +34,7 @@
 - 33 Ford Lo Boy
 - 41 Willys
 - 47 Chevy Fleetline
+- 55 Chevy
 - 56 Chevy
 - 59 Chevy Impala
 - 6 Alarm
@@ -47,7 +49,9 @@
 - 67 Camaro
 - 67 Lotus Type 49
 - 67 Shelby GT500
+- 68 Corvette - Gas Monkey Garage
 - 68 Lotus Type 49
+- 68 Mercury Cougar
 - 69 Chevelle
 - 69 Dodge Charger Daytona
 - 69 Ford Mustang Boss 302
@@ -142,11 +146,13 @@
 - Deora III
 - Deora Tooned
 - Dessert Drifter
+- Diaper Dragger
 - Dimachinni Veloce
 - Disney Steamboat
 - Donut Drifter
 - Draggin' Wagon
-- Dragtor
+- Dragtor (Pink)
+- Dragtor (Red)
 - Drift Box
 - Drift'N Break
 - Drift-Ender
@@ -342,10 +348,12 @@
 - Subaru BRAT
 - Super Twin Mill
 - Supercharged
+- Surf N Turf
 - Surfin School Bus
 - Sushi Tuner
 - TV Series Batmobile (Maroon)
 - TV Series Batmobile (Silver)
+- Teed Off 2
 - Terra-Tracktyl
 - Tesla Cyberquad
 - The Dark Knight Batmobile
@@ -436,6 +444,7 @@
 - Kool Kombi
 - Kool Kombi (Dracula)
 - Lamborghini Gallardo
+- Lamborghini LM002
 - Masters Of The Universe Wind Raider
 - McLaren Solus GT
 - Meyers Manx
